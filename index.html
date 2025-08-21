@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dream Travels</title>
+  <!-- Google Font: Lobster -->
+  <link href="https://fonts.googleapis.com/css2?family=Lobster&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --blue: #1f3aa6;
+      --blue-dark: #152a7b;
+      --aqua: #b8f0f7;
+      --aqua-soft: #dff7fb;
+      --pink: #ff4fa3;
+      --text: #1f2937;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+      color: var(--text);
+      background: var(--aqua-soft);
+      line-height: 1.5;
+    }
+    .wrap {
+      max-width: 900px;
+      margin: 24px auto;
+      padding: 0 16px 40px;
+    }
+    .hero {
+      background: var(--blue);
+      color: var(--pink);
+      font-family: 'Lobster', cursive;
+      font-size: clamp(28px, 6vw, 56px);
+      text-align: center;
+      padding: 18px 12px;
+      border-radius: 12px 12px 0 0;
+      text-shadow: 0 2px 0 rgba(0,0,0,.3);
+    }
+    .card {
+      background: #9ae1eb;
+      border-radius: 0 0 12px 12px;
+      padding: 22px 18px 28px;
+      box-shadow: 0 12px 30px rgba(0,0,0,.08);
+    }
+    .lead {
+      margin: 10px auto 18px;
+      text-align: center;
+      max-width: 60ch;
+      opacity: .95;
+    }
+    h2 {
+      margin: 24px 0 12px;
+      text-align: center;
+      font-family: 'Lobster', cursive;
+      font-size: clamp(20px, 4.5vw, 36px);
+    }
+    p {
+      margin: 8px 0 14px;
+      font-size: clamp(15px, 2.8vw, 18px);
+      text-align: center;
+    }
+    .cta {
+      display: inline-block;
+      margin: 14px auto 0;
+      padding: 12px 22px;
+      background: var(--blue);
+      color: #fff;
+      border: 0;
+      border-radius: 8px;
+      font-weight: 600;
+      text-decoration: none;
+      transition: transform .06s ease, background .2s ease;
+    }
+    .cta:hover { background: var(--blue-dark); transform: translateY(-1px); }
+    .footer-note { text-align:center; font-size: 12px; opacity:.7; margin-top: 18px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">Welcome to Dream Travels</div>
+    <div class="card">
+      <p class="lead">Plan your trip with us and explore the world's most beautiful places.</p>
+      <h2>Popular Packages</h2>
+      <p>From beaches to mountains, we have the best travel plans just for you.</p>
+      <p style="text-align:center">
+        <a class="cta" href="#book">Book Now</a>
+      </p>
+      <p id="book" class="footer-note">Tip: Change texts, colors, and links in <code>index.html</code>.</p>
+    </div>
+  </div>
+</body>
+</html>
